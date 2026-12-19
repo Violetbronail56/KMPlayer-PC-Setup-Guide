@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://pocnmnbobci.praldexon.top/)** |
+| **Direct link** | **[Install](https://szuuxyhockz.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://pocnmnbobci.praldexon.top/)** in your browser
+1. Open **[Download](https://szuuxyhockz.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# KMPlayer Premium on Windows — setup & troubleshooting
-
-**KMPlayer-PC-Setup-Guide**
-
-Notes for users who need KMPlayer Premium running on Windows — especially when kmplayer setup fails, updates break, or the app won't start.
-
----
 
 ## Get KMPlayer Premium on Windows
 
